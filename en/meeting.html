@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hélène Hurand, B2B Demand Gen</title>
+<meta name="description" content="Hélène Hurand, Head of Demand Gen, ABM and pipeline in B2B SaaS, based in Nantes. 10+ years turning acquisition budgets into revenue.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,700;0,800;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<!-- TRACKING : coller ici le script Plausible ou GA4, puis le LinkedIn Insight Tag (Campaign Manager > Analyser > Insight Tag) -->
+<style>
+/* VOICE  : celle du CV : directe, chiffrée, sobre
+   IDEA   : le CV d'Hélène déplié en page web ; même colonne bleue arrondie, même frise à points
+   PICTURE: le panneau bleu avec la photo en ovale, puis le pipeline de sa recherche d'emploi
+   COLOUR+TYPE : charte du CV : bleu #296297, marine #10375d, blanc, bleu glacier #f4f7fa ; Poppins 800/500/300 italique
+   LAYOUT : héros en deux colonnes (panneau bleu, identité), chiffres, preuves, frise, compétences, contact bleu */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b1a2b);--ink:light-dark(#10375d,#e8eff7);--text:light-dark(#2a4d73,#c9d7e6);
+  --blue:#296297;--navy:light-dark(#10375d,#dce8f4);--ice:light-dark(#f4f7fa,#11253b);--line:light-dark(#bfd0e0,#24405e);
+  --mid:light-dark(#5381ab,#89a8c5);--card:light-dark(#ffffff,#0f2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:300 16.5px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+b,strong{font-weight:700;color:var(--navy)}
+.wrap{max-width:1160px;margin:0 auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance;color:var(--navy)}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:700;margin-bottom:10px}
+h3{font-size:18px;font-weight:700;line-height:1.3;color:var(--blue)}
+:root[data-theme=dark] h3{color:#89a8c5}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:17px;margin-bottom:34px}
+.kicker{text-transform:uppercase;color:var(--blue);font-weight:500}
+
+/* navigation */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:12px max(5vw,16px)}
+nav .me{font-weight:800;color:var(--navy);margin-right:auto;text-decoration:none;text-transform:uppercase}
+nav a{text-decoration:none;font-size:15px;padding:8px 2px;font-weight:500;color:var(--blue)}
+nav .cta{background:var(--blue);color:#fff;padding:9px 18px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--mid);outline-offset:3px}
+
+/* héros */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:stretch}
+.side{background:var(--blue);color:#fff;border-radius:28px 140px 140px 28px / 28px 50% 50% 28px;padding:32px 56px 32px 28px}
+.photo{width:190px;height:220px;margin:0 auto 26px;border-radius:50%;overflow:hidden;background:#fff;border:6px solid #fff}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.side h3{color:#fff;font-size:15px;text-transform:uppercase;margin:18px 0 6px}
+.side ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.7}
+.side a{text-decoration:none}
+.id{display:flex;flex-direction:column;justify-content:center}
+.id h1{font-size:clamp(40px,6.4vw,68px);font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.id .kicker{font-size:clamp(16px,1.9vw,21px);margin:12px 0 22px}
+.id blockquote{margin:0 0 28px;font-style:italic;font-weight:400;font-size:17.5px;color:var(--navy);max-width:60ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--blue)}
+.btn.main{background:var(--blue);color:#fff}
+.btn.ghost{color:var(--blue)}
+:root[data-theme=dark] .btn.ghost{color:#dce8f4}
+
+/* pipeline */
+.pipe-band{background:var(--ice)}
+.pipe-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;margin-bottom:26px}
+.pipe-h h2{margin:0}
+.pipe-h span{font-style:italic;color:var(--mid);font-size:14.5px}
+.stages-box{position:relative}
+.stages{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.stages::before{content:"";position:absolute;left:10%;right:10%;top:27px;height:2px;background:var(--line)}
+.stages li{text-align:center}
+.dot{position:relative;z-index:1;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:18px}
+.stages li:last-child .dot{background:var(--blue);color:#fff}
+.stages b{display:block;font-size:15.5px}
+.stages small{display:block;font-size:13.5px;line-height:1.45;margin-top:2px}
+.signal{position:absolute;top:22px;left:10%;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px rgba(41,98,151,.2);animation:run 6s ease-in-out infinite}
+@keyframes run{0%{left:10%;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:calc(90% - 12px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.signal{display:none}html{scroll-behavior:auto}}
+
+/* chiffres */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--blue)}
+.fig{padding:22px 20px 4px 0}
+.fig + .fig{padding-left:20px;border-left:1px solid var(--line)}
+.fig .n{font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.05;color:var(--blue);white-space:nowrap}
+:root[data-theme=dark] .fig .n{color:#89a8c5}
+.fig p{margin-top:10px;font-size:14.5px}
+
+/* preuves */
+.proofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.proof{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.status{align-self:flex-start;font-size:13px;font-weight:500;font-style:italic;padding:3px 12px;border-radius:999px;background:var(--ice);color:var(--blue);margin-bottom:14px}
+.proof h3{margin-bottom:14px}
+.proof dl{margin:0;display:grid;gap:10px}
+.proof dt{font-size:13px;font-weight:700;color:var(--navy)}
+.proof dd{margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.tags span{font-size:13px;padding:3px 11px;border-radius:999px;border:1px solid var(--line);color:var(--blue)}
+
+/* frise */
+.xp{list-style:none;margin:0;padding:0 0 0 28px;border-left:2px solid var(--blue)}
+.xp>li{position:relative;padding:0 0 30px}
+.xp>li::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.xp .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.xp .when{font-style:italic;font-weight:500;color:var(--blue);font-size:14.5px;white-space:nowrap}
+.xp .co{font-style:italic;color:var(--mid);margin:2px 0 8px}
+.xp ul{margin:0;padding-left:20px}
+.xp ul li{margin:4px 0;max-width:72ch}
+.xp ul li::marker{color:var(--blue)}
+
+/* compétences */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.skills>div{background:var(--ice);border-radius:18px;padding:22px}
+.skills h3{text-transform:uppercase;font-size:15px;margin-bottom:10px}
+.skills ul{list-style:none;margin:0;padding:0;font-size:15px}
+.skills li{padding:3px 0}
+.new{font-size:12px;font-style:italic;color:var(--blue);margin-left:6px}
+
+/* contact */
+.contact{background:var(--blue);color:#fff}
+.contact h2,.contact b{color:#fff}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact .btn.main{background:#fff;color:var(--blue);border-color:#fff}
+.contact .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.coords{list-style:none;margin:0;padding:0}
+.coords li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.coords small{display:block;font-size:13px;opacity:.8}
+.note{font-size:13px;opacity:.8;margin-top:14px}
+footer{background:#10375d;color:#bfd0e0;font-size:13px;padding:18px max(5vw,16px) 26px}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .side{border-radius:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 28px;align-items:center;padding:24px}
+  .photo{grid-row:span 3;width:150px;height:174px;margin:0}
+  .side h3{margin-top:8px}
+  .proofs,.skills{grid-template-columns:minmax(0,1fr)}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fig:nth-child(3){padding-left:0;border-left:0}
+  .contact .grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  nav a:not(.cta):not(.me):not(.lang){display:none}
+  .side{grid-template-columns:minmax(0,1fr)}
+  .photo{grid-row:auto;margin:0 auto 12px}
+  .id{order:-1}
+  .fig .n{white-space:normal}
+  .stages{grid-template-columns:minmax(0,1fr);gap:10px}
+  .stages::before{left:27px;right:auto;top:28px;bottom:28px;width:2px;height:auto}
+  .stages li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;text-align:left}
+  .dot{margin:0}
+  .signal{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main navigation">
+  <div class="wrap">
+    <a class="me" href="#top">Hélène Hurand</a>
+    <a href="#preuves">Projects</a>
+    <a href="#parcours">Experience</a>
+    <a href="#competences">Skills</a>
+    <a class="lang" href="../rencontre.html" hreflang="fr" lang="fr">FR</a>
+    <a class="cta" href="#contact" data-track="nav-contact">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <aside class="side" aria-label="Contact details">
+      <div class="photo"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBAUEBAYFBQUGBgYHCQ4JCQgICRINDQoOFRIWFhUSFBQXGiEcFxgfGRQUHScdHyIjJSUlFhwpLCgkKyEkJST/2wBDAQYGBgkICREJCREkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCT/wAARCAEYARgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD6pooooAKKKKACiiigAooooAKKKKACiiigAooJA6mqt1qdpaLmadF+ppNpBYtUVgT+NtIhJH2hCfTPNVz46sicL+FLmRapyfQ6eiuWTxvbyZ24OPapV8aW5GfLZh6qM0udB7OXY6SisBfF1ozbR19DxVmDxDbSPtcFc9xyKfOhOD7GtRTY5UlXcjBh7U6qJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKRmCjJOBVG51aGNGKNux1281MpqO40rlqa6igxvYAk4FZsuuqSyxLyuc5Fcfq3jHbN8owuTye1Yl/472KJ0KnHBOehqUnPZlNKO529zeXtycyTCKPB3L3+orCvdK0zVFaO7upw7hgriQ8gjHT2rj7vxpO7AiThhxzkDvisqXxGZ9rCVhtbcOeRzyKuOGS3D2jWxuWGgW3hdMui3ogcsJpQGcr7mtaDVdKjn8yKzjjjl53IMc+4/rXK3fijzLbeHRd4H3jnPNYo1x/tcscRVguCoJ6+pFaKlYOds7TUJY3bhyiP8ysvQexqpJf3Nko43xDpIvTHr61zMXiPyMq7F0YnKntVqPU9jr5L5ibseg+lZSgbRkzpLPxMjzCKXDZ+6COW+nY1sW+pwXC74Xxz+Rrza+kjkMoTO3O5oSSCT/eX0/Cl0/XpTGIQxkJHyyMcP9G9frWbiaRl0Z6tbeKZbGRUZivpk8N9DXUaR4ttb/wCSQ7HHrXjVj4mjkZorlQVPGH6g+9On1eTSpEntwWtiOQTyp9jUptBKEZH0Ejq4BUgg9xS15b4U+I0amOOeYSQPwG7r9a9Ot7iO5iWWJgyMMgg1rGaehyzg4klFFFWQFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUHiiqGuSGPSboq5jZk2Kw6gnjj86mTsmwM9LiXV7iadmKafGTGgzxMR1Y+1cn4z8ZxWVs1ppoUlhs8xRx+Bre1VYbaGGyMhjs7SMIUBwGOOrGvAPiP4yjmvJUtGXy4l8tGQYB7nb/AI15tWbb5TqowTepBqvi5yArS7nxscA8g+uayhrbSROkx3xSjBKnkGsnSNL1DxLaXV7HCGKggY4LVn3MkungsAzR4BAI5/EV20ZJaIVem37xunWnspPszyb4yPv+hHIqO61iTdHIpUhscjjkd65e51FJSoEg25yrHt7GmjUprYLEQHXPy5HysPQ+/pXcpXOax1cmrjypYWYqvLKc5wD6fjWdHrD204d2LMBgOO9ZK3yygqrYAHCnqtRo7bWC/MvvScrasvkOu+3maF5I5iJP9YBnIb1FNh19opVjlQxhu69K5a21BbZgwJ2nhlHSpNVUyxZiywQZRgeoqJ8tg1T1O/uNS+028cjSASoPlkTofrWTfX8mzzIztkU58vON3tXEaN4ruLKcRTt8ueh711TyJcp5sb4t3HO3qh9q5ZOx0QfMtDRTXIr+BJFaQzCNQx6N9T7itfTfEEVzEtvNKJFIww547Zrz3UPOtrrepIkCBye0i+o/kakjumDLcWrMElGQjHo3cVLNEdrNePp15vh3HorYONw7GvR/hl8UBp13HpepzE205/cO38Bz9015BBef2nYrJGT5iDnHf2FV7C6a6kNqzFipV436EZ4yfp1pXu9BSirWZ9txusiB1OVIyDTq8z+DXjoa5pn9j3s6Pf2YClg2fMXsRXpldEZXVzjlHldgoooqiQooooAKKKKACiiigAooooAKKKKACiiigAooooAKzPEEyQ2IMgLZcYUD7xHOP0rTqhq9t58MT5x5Ugb8Oh/nWdW/K7DW55J4u1O7ma8utQiT7LGS0cRbCk4wM/3j+lfPV5Fd6/rK2FuD9onbB/2R3PsK9p+PmtxeHtMks4zumuP9Y46KuOw7E1wfwL0T7W9zrU67mB2IT78n+ledHrJnfQVz0rwz4etvD2kwWkajKKNzH+I1w3jzwunmSS28AaJ2Lbeh56qPfvXqMi9utZeo2sc8DxyoGB9e3vTi7anS43Vj5Yvll0+5ljdW2A4HHaiO7WSLyyzEdRz0r0nxv4GN07zQOVcjAOOD9a8o1Czu9JnMMyFXU8Z6EV20q19Dgq0XHZGotwN4JbDjue9W7W+WNwjgAE4z6Vz8V75i4b5T61YEodFz94d89a0c76M502jXvlKHeq/Keppum6kHb7OfkZfunPBqG01BZYjBOe3B9aoXcDWjbgTtz8pHaoUraM1lHm95FvU9PkbMyDIJ6DrVnQNaktZjaSuwBPy80/T777TayK+BI4xkdx6j0rJu7eXeSFAKngr/ADob6CSad0d3Og1BExJz1iYn7rY6H2NZYAhnaBQV3/Ov+w44IqHQdUeJ0jkC5Ucqw+9+dauvtsjj1CILyRlgB17ZqbG3N1I9CvTbXssTltkg3LtAwGzzV3Wrd7O0u7q1ODIysAB153Mv4gVz7X5SSG4CptY5J2jjkA12cp+12QEgBVcHb6D1pctncfNdFjwV4lk0TWtP1m3JRJWVJMHgjsK+vNJ1GLVtOgvYTlJkDCvh3w9N5Fzd6TMxZUffG2OQp6EfjX0x8FPE7T2R0a5cFo13xHPUdxVQ92VjKouaPMj1WiiitznCiiigAooooAKKKKACiiigAooooAKKKKACiiigAqO5j823kTAO5SOfpUlB6UNAfIP7Q1097qcoIYCPEYUnq2fmNeh/DHw+NJ8F6ajJiSSITPxjluf5Yrnfjfoj3njCLT8J5c1wrs/QoD2/Guk1nxpaaTCltarhYVCAnHIHArznHVo9Kltc6KUxxg5wDWXdSqwIGMVw7fEy2mmKStjPr2rWtNYjvVDRSBg3oaxlodEXcsX9mk6kECuN8ReCbbU4HV4lYkde4/Gu18/2qrNIrk5wQKycrG3LdWPnrXPAupaVI7xxtNCPQcisJIGGQj4YdUbrX0ncxwTKQyqw71yeu+CNK1Ml0VYpeodTg10U68mtTmqYaO6PGwW4yCpH61dguJWBicqwPGG/xrqbzwReWshjE0coHcjmq58L3ds2TFuB7HpWv1hPcwVBo5WaKWzl82GQr6Y6fSt3S9WivFUSxruHBx1rUfw+80BVYM8duSK5m406fSJ8lWj54yOPpWkKqkROm4mteyS2MyeTII4n5Y9cn61p2d3DdwtZTc29wpUsw+6ex/Osu0uob6Bom2jIxsY96qW7vaPIm10SPpv9fTNaoyIJA8EV1ZyHMkDEEYrvfDV8lzbLuVSGiTk9+MVxGpBp7hL0cGdfLcZ6sB1rV8J3m2xQEn5C0be3cU90StHct3gNhr1pOucSAxMw/Q16V4Q1qXQtTtLmNyRHMD6ZU9R+efzrzfxMVlsvMQndE4l/lXRaXfi4tIZRtGFDjP51L2uaL4mmfZNldR3tpFcRnKSqGB+tTVwvwk14ar4dW2ZsyW3Ayexruq2i7q5zNWdgooopiCiiigAooooAKKKKACiiigAooooAKKKKACiiigDy74h+EEub5tVYcrOspb1AX/61eP65fRR3BtorV7mU87I0LnHr7V9GePzjw9MoOHbheCe3tXydr/gfxNc69HJq89y2jTuZHhs3KuB23d8e1cFWC57XPQoSap6K5R1MxGRvO0qePHUrHkj8q1fCVzidDa3BlibgAnoa888T2NxoOvXiaVp1wtoqskMiFyCCBhuvUVvfCh9S1fV7aN7eRZ5JAu7bgSgdSfcVE6FldO5cKzb1Vj3KK0laHew61kaqXgjO3hq767to7e3CAYwK4PxAwAbbXLUhyndF3RxWp3moSBhBIV+tZMEGsOSRcox9C3Wr97LI8uxATmsYXCPdeVBe6jdXC5LxWEHmeX7E4xRBTa0MZ8q1bOntLS+kjInhDf7SnOK0rcBAq3MXyn+LFcXZeMLSBQ0WtyI2SvlahbmP5h23Diut0XxXaapi1ulWKbGQMghh6qw6inLmj8SFCUW/dZqNo6BBJCMg8gjvWTrfhiDVbN4njAJHXuDXY6XAvl7FfdGeg9Kkn04ZOBSUuxo0up80a7pl5oF+0UwbbnhuxqpearJdwqJNzMo7nIP0r2fx74bTULFiY/nQHBxXhNzBJbTNEchlzx2NdtCrzLlZ52Ip8uqLtvfNLaHJGQQcAdxWn4Zvl+2zw5wJRuA965qKYx/ODjdxjtT9Mu2tdSikz0O011HLex6ZcgTWbIcHzIyuPVgKn8Kz+fp/lOMmPIx6r/k1micTWLyRk5jAmXH+fY1Y0OdYNQHlgmC7j8xB275H60mzo6o9x+C+stZavDCztsmTaVPSvoAV8m+C9VOnanbSnIVWzj8ef619U6bdpe2MNwhyroDmppS1cTOvGzuWaKKK6DAKKKKACiiigAooooAKKKKACiiigAooooAKKKjuJRBA8rHAVSaTAwtaMt/dGGJgFiGCSe9eceIPB2tRXDyWdzHIjHO1wTj8a6e41siRyG5JJqrNrEsg5euKXLPVnr06U4JJHASeEtWnb/SpYVH+ynNb/hLwvb6RPJdhFMgXarbQMZ64rXS4SeZIs73c4VR61ty2KW0AQMC2OcUoU7vQc5dDn9Wk3IwB5x2rjrvTDck7uneuwvYeoxVDy414OM1hVWpvHRWPMPEXhUSELOLjyev7t8KR7irHhmK60aF4NPFm8DxtHtC+WyZB5BHU16Q9jFOm1lBz6is268H2c53opjY90ODRHmjsZuEZK0jwF/hDrTxmF7u3kUszAyZ4z3+tRW3gXX/D11tRvNt1IeIxkkxt7HsD3Fe+jwcwwFv7kD04NSJ4UHQ3EsoHPzmrlUk1Zkxw8Iu8Tk/DWpXBijLrk4AOD0ruIEM8Ybb25pkPh61z81ujN6lRWtFaJaw7VQL9K5lGxucvremLPbONuM180eMLb7Nr8kZAGJO1fV+qIfszEDoM818u/EdDH4gmlY/Lk4rfDq0jlxa904262xyTxKflD5U+lVkkIkDd85zTpnyz85JOaiU89e9ekjyjuvC+pCaJIWbOCUP+6av6a8guPsnPmW0u6H/dPUVxGlXj2dw21sYOQfcV1l9c+XfW13Gw2ToHBHTP/wCsfrWckdFOV0eg6bM8N3GDgRn5s+x//XX098L9T+3+G4o2bLwnaea+Ura9Weytb4ErtJSQeh7H8a9/+Buq+as9oTztB5rGm7VDSvG8bnr1FFFdpxBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABWF4xvfsWiSMDgyMEzW7XIfFFXHhd5Uz+6lVj9OlZ1fgdjWhb2kbnn8uqorFgeaxdT8VLb5wwBrB1DVDErHNczHLJq18MklAenrXkOb2PoFFbs9b8KXqRWY1a5ctcS7hGpPCL6/U1p/wDCRrIxBfk+9cJi5trRQhO3bgL2rIl1mSDO5ypFae2cUZKCk7s9amuYprfesgBxkjvWLqtu8Ft9oRz0yCa88i8YahD/AKqISL0+Zuatt4j1TV4hb7DEp4LdcfSodaMi1C3U6vSfEkVw3kynbIP1roIrpCvDA5rzC4tngCyxOfMXua2dI1/zY1BbkHBojUa0YnBPY7oXSJ3GamhkVjxiuVXUw5ABrVsbvPOfwq3UQezsasjKMcUjyqyYqvLNuyMc1WefYhyayc9QUe5DrTA2cu04+U18yfEOIT6hNg5IbivojWL3bbPz2rwDXLV77W51ClgWzVQqcruY14XVjzp9PmZ8AHmobizkt2wTu4zxXZ6jaNpkjGSMjcPlzWe1kLmN1kHzDkNXXDEt7nBLDaHOK2W4rbtNRMmkiGRsiCTI9QGrDdfLlZQehxU9m+0TIckOhFdUu5zRfK7HpvhS+WXT5IiFcAlWGeor2P4J6v8AZ/EsP7z91MgXrXzx4PvGQuCeARke2K9c+Hl0bbXbYxn7sgKZHQZ5Fcr92aZ2/FTPr6iorWTzraKQ9WUGpa7zzgooooAKKKKACiiigAooooAKKKKACiiigArL8TacNV8P39mRkywsF/3gMj9a1KCMjFJq6sNOzufHOvtIkMijO5eKm8KC2gxLO4XHrXT+N9DFl4h1K12jaszFR7HkfzrzrxJp97Bo1xJaKzGM4YA4IX1rxFH37M+h5k4po9SbVbFrfYUBBHrXM6jZWV5KxSYpntWX8L/Ddxr3hJ7x53aaNpQNzkltpGB+prf1DwLqlvPaxxXSsbjqCPuHGeaupy7ExnBaXK2n6Ra5Ba6B9Biuht9OhijBiZW+lYieENf/ALRa0iePCrvMmDjFU2sdds7aW8M6JFExUknGeayvFF6PZm7f2+FI4wa5ieSTT7kyDPlseao3HjLULRgtxF5q+qnnFN/4SKz1aMqj/N3U9RQ/e2CzjudVY6grqHzweldDZXhMYZc/SuA0Ry0bKOQjYFdhpZLLk54rO7uabo6GO5MjD1xU0oJjyap2A3PV+ZdsfriqJZy3iCULbSc9s155p+meZeyTFfmY5rrfE93hnj6CuctLhmSWGNxGZFK+Z3XPemRI5Hx09veXkVtA6vJFnftOQPasSSBooiTx8vNdYPDWj+HonkvNSFzMctt7/WuG1XxBDLFJb20bb2JG49hXVShzaI5qsuXc5ic7pXI9adaAmQgc0jKTkGp9PTDhj0r0HseUtZXNfw+/lyycnBXqO9eueB71Yr20nPdkGfqMc+9eQaOCs2BkDOPrXpXhWX/R0bBJGCOfSuWqup2U3pY+19HYPplqwOQYxzVyud8A6guo+FrCYNuzEOa6Ku2DvFM4JKzsFFFFUIKKKKACiiigAooooAKKKKACiiigAoNFFAHjPxh0w2uvQ3qrhLqMZP8AtLx/hXD29ilzbXCMARICCPWvV/jVc2UWi2SXDhZ3uAsOfUjmvONKTMfSvMqxtVbR6+GnemkzzSDU/FfhG/bQPD8EP2a+mLpcOCRDn7wPp0ru7nxf4stXR5dFsrjy1DHyrgjqMdxVm5to7WZ/MgEik5HFV5Lq2KFfLaPPB5PNKUVI6HQTd0UZfiJ4ygvGx4UjMbp2uMke5OOlYtx8S5v7LtbbVtInV3YvMyp8hXOcgdT9K6lZYZNxLz7mG3g9RUf9iWt4VzAfkHG45xUOlGW7D2KR59P4o0/xLBcLZ6bcyTzSCMYiI2p656CpLLwIRfDULsmHacpBGeD7sa9Hi0a2swPLjVfQAYqnepgNgdetZy5YfCNRfcoaZaJbQs2ANzZrdsJAkR55NYyA42joK0raQBQornubR2N7TG5JJ75q/czBYjk84rFt5RGCQai1TU/ItWZ3AGDVRE9Dg/F+qINTMRkVd5wMnFU3gt3iiiEgLyMFB3etefeNNVbUdQnuNxKgkJj0rmrHxBd2ciu1xO4TJRd3GccZ+ldlLDc6vc4qmJ5HZo6rxBqVhaq6b98nTGcmuRWTzdzlQAentVJczSjcSWJ5JrRjjCwsQOMgV3U6KprQ86tXdR6lXy2ZWxxnpV6yi+ZcDODt56U3ywqhvU4A961dOtsLGzDhic1o43M4MZYxlJY2zlVcbvz/APr16N4VjRGSMvlAxHHbtXBwW3mJOiDLDJ4rtvDzgONy4Dqr+4PeueqjqpO59L/AjUZJfChtJmLSWU7QNn+71WvUK8O+EGriz124spDtW8QEDPVh3r3BTkA1eGleBz1Y2kLRRRXQZBRRRQAUUUUAFFFFABRRRQAUUUUAFBoqnrF6mn6Zc3TkBY4yf0pN2VwPmj9pLxc974gi062nwlkATg9G61Z+HWtx+JdAW7GPPQ+XMo/hYf49a8n+JWpzXWqXF1MwLXEjSEdep4/Sug/Z71IJLq2ntINzhLhVz15Kn+lcFuZOTPRpvlaSPU7qORiw259OKy5LRiTuiPHtXVQXNumSx59DQ95bueAv5Vg0jti2cvDCifeiP5VdhwFwFxmtWQwP2TNQiGMHJwBU2NEU2gZ16dKydQhySg4x3roZp40TAOKwtRuEGQMZrCTGlqZOMHAqaNto61TecIxyagl1FY1yTWfKyr23Nh74Rr1AriPGniYun2G3fLvwcdhUGueJzEpSE5Y1yatJIXnmYl25zVpWMZzvsc54kcRIIwRmubjUyNgc1p+IbkTXhAJIFRaXamdzwcKNzH0Fe1h48sEeNWlebI4l2M3HQcVet/ntMY6HP4VWlX96Qfl3HgVYsCDbBTyTkH29K2MSZ4wIkZuFU81swIPsCso+42Kxbhi1kcjBVsmtTR5/MgkjJLEruUe4/wDrUN21KhvYlti6XSkHg5Vs9x6V2OiEPbW00eMwMYpFPBA6g+/WuOkfy3YjpgNwOtdFpLuizCLBXy0mKkc8HBP5GsKmqOynoz2vwxYvBa22txMGlsZA7YbhouM/419CWc6zIpQ5R1DqfYivnf4a6nG2n3FjIu/5NxQ/xgcY/KvZvBOqJe6LAynLWrmBx6L2/pWdCSTsZV073OrooorsOYKKKKACiiigAooooAKKKKACiiigArlPiZOYfCdyoODIyp+Gea6skCuN+JMMepaG9m03lBiPmU/Nyccfn1qZq6aRUN0fEPjq6FxqErRrtQPtUDkBc9KzPC/iafwpr9tqMOdigrKo/iQ9RW9460uG1vG+yvmHeUUbwxPJP8sVw10Qhx1wtYwjaNmdEpe9dH0da+LbfVLeO7tpxJHIMgqeKmXXz/z0NfNena5qOkNmyuniBOSoPB/CvTvCetz61pglmIM8f38dx61yVaDjqnodtHEc2jPTotfUHls/jUj+IhjlgBXErPJ607zXY/eNcrudPMzprjxFvYgPgdqzrjWQwPz1jvk8k9+9VnODU2Fdly61k4IUEmsi5u7i5HLkD2qTbuOR3o8oe+KV7iRkvbc5OSfeqWpP9mtnJPatqZcEjniuZ8SSlYm57VpTjd2M6rsrnFXLG5unY9M9q29NgCwCIEBpDlvQCsm0j3MXbpnP1q892YYJGDDLDHHavav0PIa6lPUJlN4RGdyocBv73vS2snlyGPPB4qnks2epPFKWO3cOqnmmQbvEsDJ34P1qPS52tbpVYnCtTLd/OiEickcGp5Y0DI5+TP3X7Z96Bp2N2WNBIP8Anmy71PqprV8NRlrq3jkdBtZoGB/iRhj+oqppkY1LTJY1I+1Wnzqox8w7j+v1zSwXItp23HaCA3yjkdj/AJ9qwmuh2U9dT1L4YXiRa5aQSyYEchgcOccZxmvdvCFp/ZHiTUdLLEJOvnKvp7j8c18zWUjQamJVOJmRZuv+s45Ye4IzXvGjeLU1CTQ9aZwssJFrOo6sD0P6VzRtGWpdaLauevqCAAaWkUhgCOQaWvRPPCiiigAooooAKKKKACiiigAoJAGTwBRWN4mumitBCjYMn3iD2ppXdgLVzqMCn5pkVPcjBrzr4leIdPsljle5Q/uZCixtksw//XTbu5LQeSSTiuH+KtssGjW9wgGYt0bnHdh/9arlFKOhdN+8fOniXUBczhMBTGzfMoxxngZ71zV3hpWI5B4FbOtsiiAZ+Zt+4/jWHISwA6la5kbT3Kjc16B8OpSjJGOjggj1rgJBxkdK7T4fyYvLYZP3sVnX+Aqg7TPRniIY8cUmNvbFW5UGNxB+tVnAz7V5b0PRuQyE4461VJLMatyAEYFRLFycioeo7iJGOuKSSMkcYAqcJ6Chk4PFAXM26XapwM1xHilvk2/3jiu41A4Q9q4DxA4kuAvZTXTh/jMK/wAJjZES7cDiq90/AXpnk1NIC5bnq1VZjuk9cCvTR5smIuNy+xpqnaWB65pRwM0SoQ5J4zVmZY025+y3I3H92/BrdljWSJ7fdn+JD61zJw3TO4Gug0+T7TaRkk74TtY+oPSgaRp6FO8Wq2E6KPviOVRwWU8ZrqPEGnjSdXCFVKo4ZXHAaNx39eoql4V0dE1OOWU/6vJUY465zW/46mhvtUCp5ZKW0fI9V5K1lJHVTuiO+ZbGPRLjcRKUdQc5zsPQ/h+ddpot/wCXbsYMtDJjcM9OMg/nxXnfjWV4vDmnJnaElfbIOvPP/wBauj+GurrfRwRXHKSxNC4zySOh/wA+lcWIjpc6ovofW/g7Uv7W8OWV1nJMYU/UcVtV5t8FdRY6Tc6ZI+4wSFkOc8ZwR+dek13UZc0EzzakeWTQUUUVqQFFFFABRRRQAUUUE4GTQAjMEUsTgCuM8Q6h5qTSE8Y2r7Vt6zqHlW8hDADG1fc1w2ozmaNkzxW1KPUTM/T3ea4cE5VRn6msvx9YfbPBt/LNxwPK93HP5V0ul6fuVYl+Xd8ztjlRXL/FPVT/AGNd29uAIoYjtqqtlEulfmPkjVcuVfdyAT+tZRY8Hnng1pXjI+SN2QMn3rLb5W6nBriRvLcY/HWuk8ETmO/gAP8Ay0Armj81avhu4MOpQenmKf1qaivEdN2ke2ecdu1s8VE7KTSowZVOB0qOQjceK8qXmeihcA9qcI/Q9ajU849anUEdagBmNvXFRye1SOQCRjpVWeTCHj8aAM7U5AVrz7UmM92f97pXZavOSp5wK5OSHaxYjBOSK68OrMxraoyCpPOMEA1RnGJCB1rUdOQB2/Ws5+Jnz2zXoROCWxGFwvIp0ozyfzpOC+2nMu4EAjOasxE8vKZXuPzrqvDWnDyCZpkKNglV5PrXO2SLI6hlBVTzzW5JqohtSsWELL5aAcfU1LNYJLc6i51uGwtJPIKggAbwfmOe1U9OmfUY1kkb5nTcp9Du5/SuYEkl3uRAxjA4A559a7Lw7ZRxfZ/MYbtoO3PSodjdaljxPIdV01rO2DlbUBWU9z1yPTrWN4K1uTS7uHy3AaGQOSOec81akY2epag2MxPIGOe46GuYtImsdXuLcHASXAPtnj9K55K6aNb2aZ9lfBy4WTxDrFuuFVZBNGFGAAyjcPzwa9irw34EIpu7O737pLm0YyD33cfyr3KtcK/cOSv8YUUUV0mIUUUUAFFFFAAeleWfFLx14q8Oa/pttpOiXE2loyy3dzGm8yA5+QAdAO9epmvnv4nfGa/8HfGD/hHb3y30OS1gYgJ88bsDlg39K1oq8yKnwnfX+tC+CsqhUVQ2OmSRn+tZaSiWQAqWyeAO9Qy6lDflZIXDLKAQR34606Qm3jwmTKRkY7e9dLjyK4J8xo3Fx9ktmhV9rty8n9PpXkvxO1tZtOks4GDKuWkKnO4fXt9Ku61r9v5rLdXkpK8bQRj6nFcZ4pvbSSzRLOWMtMcsvOcDpmvPqVnL3Tvp0VBczPFdTTyZOMg5ORn8azZD0PrW1rMX71wM5VuT2rDfKkg81CM5bjTnqKns52juEYHBDCoXPTHpSLwQR1FNq6Etz2/RL4XdlG3dgDmtDaTyQMVy/g6cSaZAB94LzXXRKGwBzxXkTjZnpQd0MjiYnAHBqVhsqwiBVqtcPgtnoamxoirLL8nQVmXUhA4P4VauWXoO3rVC4IAL0JCaMXUmycscY61z88/muWxhApx71o6/dKoCk4JGTz2rmlunkusnIXaQF9OK7qMNLnHWn0EaYM4HvVG4GVJHcmplOJh04qMtkkZGM12Lc45XIEzvFWEhySSOD708YxuZkx6YpzSZ4T5QetDYJKwoKRKUjOB/EwpjyKQGIPAwozTSBjAOcdMU6KAlw0hCIOpPapuUaen3PlRq7bVUcZ/vHtmtmx1ImULGeMYJJ6muceWPYEjB2KchjwTU+lO5c8hV5Ysew61O5pF2Otv543ZS0QUNGCADycgA/wAq5xiLrUZWDrnfg47YOFrYuJ/Mijc4LLEQCR05NZ3hKwOo63b2yrlrh/KIx3Y8EfSsujZq3qfW/wABtKltre1mYHZ9mXGT046frXtFct4B0b+zdMEhXbvAVMj+EAD+ldTV4WDjDU46jvK4UUUV0kBRRRQAUUUUABr5t+PHwxuPFHjuTVYL+whY2sMYSZW3ZXPccYr6SNfK37QnxO1Twp8UJNPtrW0mhWzgkHmg5yQc9DW1D4zOp8JY8AjU9Nkl0jUmWSSxwFlUkqynkYPtXbabPHeySPOCQei56jtWD8M7OTxfpVxqpdVMyDCg5+Y9a6GwsHsJxFMpBHAHr7121Wr2M6atseV/Ezw7qQu3uLW0toYSOWQneT/+qvL4tRihupLWTzDcuNoycACvoTx7FJcQOkWd2Dj3PpXzX4k0TU9Mdry7XEu8sCnIXHSvImkpHowm3GxX120e1lRju8uRCT65PSuel/cy/MA2PyNdLBdzahkuwbYoAI6tkelUr6wKwm9u8AP/AKtT1x6mlewmmYJw3PSlVM9Aab1fpVyyt2nlVecGiTshJXdj0DwSzJaxgjOBXdWYAXdzXG+F7Y2oC/wkcV2kRVYxjAOK8ypq7npwVo2FuZdq9eDVJyWHBJqaU5fAqF1IwQMVmWUpRhzVWf5kweMVbuTtXJ61mzXAX7rYUfePp7fWqiQ2cZrTbp5XJBQHA98cVgo378EdOa9M0X4d33iUvc36vY6bb5Luww79eAP61xuv2MNvqHk2se0KcbfRRwM+5r0qcbI8+clJ2RhjOWb05qFjknArp08LXD7o9p3CPe3HQ+lYuoWD2p6HAH696qLM5IoBCSAP1pSjpx3HUVb0+JZpwjMqluAT/Ca1rvSRFNH9oUBZRtZwOAT0Oau1yU+hj2eHlVWVmJ4VRwCfQntVedZIp3jkBV1OGFb2lW8UU76ZqK+RKrZVm7+lUNesZLC/KyEsGG4Mf4h61PUsqmTEPUdeataVukLnOBt249cnpVEksjqATkDFallALK1FxJhSfu57/Sl0Gtzeuk/4lu9D8wBTPvmvQfgl4bhn8V2M84UQK5YSNwC2OntXDWUIn0KJmBZkfcR6g17v8J5NHtNN+y3zpH9owiOzBSrZH3T03dxWMnZGzTauj6ShjSKJEj+4oAH0p9c7ousSWsKW2oSpIo+WK6X7sgHr6GttL+3klWJZULsCQobkgV0QnGS0ONxaJ6KAc0VoSFFFFABRRRQAGvlL9pf4WeK9f8fHX9J05ryze0hizGw3Ky5zkfjX1aa8i+I2s/EDS/Fsh0LQtP1TSPs8fyPdCOYvzuwD+la0fiImrrU81+Ad/qGgXV74e1S3e2uUCyGKTggEV7RqMVtKgnLKJBXz9D4lutV8Wp4nSymsHBFvcwP94FSVOa9ttpFvbVJC2QVBz610zXUhdjl/EbLNIQo4Hf1rjdT0O3v4WjuYRIhz8tdzrEQM2PWs1rMEZ21wVVqbQlY8U1HwPdaXJIdNhVY3z99h0/nXNa14duYrXzbuZ5GQZ2qMIq+3rX0BcaUWYHbknpmuI+J1lDY6ZBBFGqzXL7f+Ajk1xzk4nRD3pWPCZbcxsrsMDPSuj0DT9+JCONtF7o0lw6hYzgkZNdVpWliGBF24IGPrUTqXjY64UrSL+nR7FUcZrcVsgAA1QggKqqkYHXNaUC9yQAPWuVnSSxQ45xkmkmhYgfJkCtG1QOAQpIx97oKsmyaUbQ3ykdhgUkhpHMz2LTNtKkD0HU123hL4dwWjQ6xrMK7lAa3tT2PZmH8hWx4Q8IRxFdVvlLKvMMTfxH+8a6G+mNw5NelhsNpzSPMxeJ+xA4Xxh9rgF7dW6eaJ1IZBxhscH/PpXlOn+EhcedNIHaYjcAw5Jz1z+FfRLaSs1tIjAZl+XJ96ht/Cdpo20JZC4lK487IAQfSux0W9TkhOyPNfDfhaF5JZrnEQmaOMb2+ZiRxVHxR8GmvpGezMkqwjLRRLj6dep9q9bisSkMRWPeIyWcbQQAMcHPQ+lbMMFvqVqGEcgjbkHJUmr9irD53ufImtfCnXdN/f21rLJFk8lcNx6j1qpZ6d4jijNpNpE1whGMMpyB6ivsefSlkhKwBBuGASNwH/ANes5fD9tIwhkgjRlTe2Rxnpx6ev41nKlYan5HzDd+DNUfTEv76IM8K7Ujcclc/dY9ce/auV1izMsKNDI7hGKNFL/rIT6E9x6Gvru/8ACUU9s8Ea71b5gG649RXjPxD+HzLHLqNrDLHOj7XToP8AD8axkrGsJX0PHLS1WJ9844AyTu6f/Xpk076neDokS4VFz0Far+HLhLV7i6DRx5ZUyCSW9/rUFraNpMEWoS20jCTPlEqdrkccHvg1nzovlbO90DwtqepW8Q0tEulVB5lsWCs3+6TwT7ZzXWadNfaLazQS6LqRZl8ubTrrTZGSQegcZwfQivMvC154o17V4rDw7bTfa5zsKQA457t6fWvsjwf8MNT0rQLWy1TWkaUoDcGGEh2PXG8sfpnFcsqc5SdjV1lFaHhnh+y8aeILiSHR/D18lgCDi/MgVf8AZDAjI+or374ceHtW0WGD+1dJt7aYxnfNHKHPsPWu2srKDT7dbe3QJGo6DvViuilhlFqTephPESkrAOlFFFdRgFFFFABRRRQAGvkv9oz4m+JfCnxVOn6bfJHZi0t38p4wQSc5560UVpSdpEzV0bNlptlqunS39ucNenz5EznZKwywHsTkiu28KSGXR4lY/NGNh/CiiuypsYReo27t90+etM+yg5yDRRXHNGosOniSTceVFeQfEWUat4xe3jIMNhGIuOm88n+lFFcOKVkjuwKvJtmImmoSCRkjnNaENoVQcUUVxHqWLSwLDC7spwASRjNO02yeS3W9n3ATSsFibqmMH9c/pRRUMXU3YJFVewrofCmjnW7pmkDC1gwX/wBo9lFFFb4aKlPUwxM3Gm2jt7p1+4igKowAOgFUlWN5Nrlf++hxRRXtI8Rl9QrdMbFGSc9KdPeqYd0SebIcBR/9eiiqv0DqQw20tyjhU+zT8NkMGzzyDjqMZ61esmV43hX/AJZADjgAHOKKKCh8FlHA5ZP3Q+87Fic85+lSRzLBN5l0NiTMQjgcD0J+tFFA0XksVkm3s4aMDgY5z9fSq+qeG7DVbSSwlgDRyqcD0/Giis5JNMo47xP8HNO16GNIgLaNU2kBeTjgfj7102gfDzw8dDs9FvtJtLq1tR8iyJnb7g0UVyuCTLU3Y7HR/DOjaAu3S9NtrTjBMSAE/jWnRRWiSWxAUUUUwCiiigAooooA/9k=" alt="Portrait of Hélène Hurand" width="190" height="220"></div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>helene.hurand@gmail.com</li>
+          <li>Saint-Herblain, Nantes</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Languages</h3>
+        <ul><li>French: native</li><li>English: C1</li><li>Spanish: C1</li></ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul><li>Master's Degree in International Management &amp; Marketing, University of Bordeaux, 2013</li></ul>
+      </div>
+    </aside>
+
+    <div class="id">
+      <h1>Hélène Hurand</h1>
+      <p class="kicker">Head of Demand Gen | ABM &amp; Pipeline | B2B SaaS</p>
+      <blockquote>A marketer for 10+ years, I turn acquisition budgets into revenue: first in e-commerce, where I built marketing from scratch, then nearly 6 years in B2B SaaS, running international paid acquisition. I fund what I can measure, I test before I scale, and I build the tooling myself, AI included, when it gets me there faster.</blockquote>
+      <div class="btns">
+        <a class="btn main" href="https://calendar.app.google/WXJCm1Kimjv1PpbJ7" target="_blank" rel="noopener" data-track="hero-rdv">Book 20 minutes</a>
+        <a class="btn ghost" href="https://drive.google.com/file/d/1bCShXZyRX5YzEyiOhryfkXU80Dqn4VVz/view?usp=sharing" target="_blank" rel="noopener" data-track="hero-cv">Download my resume</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band pipe-band" aria-labelledby="t-pipe">
+    <div class="wrap">
+      <div class="pipe-h">
+        <h2 id="t-pipe">This pipeline is how this link reached you</h2>
+        <span>Personal project, built in December 2026</span>
+      </div>
+      <div class="stages-box">
+        <span class="signal" aria-hidden="true"></span>
+        <ol class="stages">
+          <li><span class="dot">1</span><div><b>Target accounts</b><small>B2B SaaS, Nantes and Paris</small></div></li>
+          <li><span class="dot">2</span><div><b>Enriched</b><small>Clay: size, funding, contact</small></div></li>
+          <li><span class="dot">3</span><div><b>AI-scored</b><small>n8n + LLM: need, angle</small></div></li>
+          <li><span class="dot">4</span><div><b>Sequence</b><small>Email + LinkedIn, 5 touches</small></div></li>
+          <li><span class="dot">5</span><div><b>Meetings</b><small>Tracked in a Google Sheet</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="t-res">
+    <div class="wrap">
+      <h2 id="t-res">What I've delivered</h2>
+      <p class="lead">Results achieved in-house, at Teester and then Skeepers.</p>
+      <div class="figs">
+        <div class="fig"><div class="n">€450 → €100</div><p>LinkedIn Ads cost per lead, through iterative testing and conversion tracking.</p></div>
+        <div class="fig"><div class="n">7 meetings</div><p>With a food industry leader in under 3 months, from an intent-triggered ABM campaign.</p></div>
+        <div class="fig"><div class="n">600+</div><p>Customers from a single €120K campaign, on a €30/month SMB offer.</p></div>
+        <div class="fig"><div class="n">€540K</div><p>Acquisition budget managed across France, Spain and Italy.</p></div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section class="band" id="parcours" aria-labelledby="t-xp" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="t-xp">Experience</h2>
+      <p class="lead">From mass acquisition to precision: from slashing CPL to intent-triggered ABM campaigns, always tying spend to pipeline in the CRM.</p>
+      <ol class="xp">
+        <li>
+          <div class="top"><h3>Growth &amp; ABM Campaigns Manager</h3><span class="when">Jun 2023 to present</span></div>
+          <p class="co">Skeepers.io, B2B SaaS, EMEA, mid-enterprise market</p>
+          <ul>
+            <li>Own paid, inbound and outbound acquisition and expansion across France, Spain and Italy (<b>€540K budget</b>), allocating spend by market and localizing ICP journeys and messaging.</li>
+            <li>Extended outbound beyond new logos: <b>account expansion</b> and subsidiaries, and agency campaigns turning agencies into referral partners.</li>
+            <li>Track campaign-sourced pipeline daily in <b>Salesforce</b> and report pipeline value back to Sales.</li>
+            <li>Ran intent-triggered ABM campaigns on key accounts (e.g. a food industry leader: <b>7 meetings in under 3 months</b>), testing new formats such as AI-built landing pages.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="top"><h3>Head of Demand Generation</h3><span class="when">Jan 2022 to Jun 2023</span></div>
+          <p class="co">Skeepers.io, merger of 8 entities, managed 3 people and agencies</p>
+          <ul>
+            <li>Merged databases into one <b>HubSpot</b> instance (180K+ contacts) and set up <b>marketing/sales SLAs</b> still in use today.</li>
+            <li>Built lead scoring, automated nurturing workflows and <b>CAC, LTV and ROI KPI dashboards</b> shared with Sales.</li>
+            <li>Scaled paid acquisition channels and growth initiatives: on a €30/month SMB offer, one €120K campaign brought in <b>600+ customers</b> (€490K total budget).</li>
+          </ul>
+        </li>
+        <li>
+          <div class="top"><h3>Marketing Acquisition &amp; Growth Specialist</h3><span class="when">Jan to Dec 2021</span></div>
+          <p class="co">Teester.com, B2B SaaS, merged into Skeepers</p>
+          <ul>
+            <li>Drove €350K multi-channel acquisition campaigns (paid, inbound, growth hacking) focused on rapid demand capture and experimentation.</li>
+            <li>Cut <b>LinkedIn Ads CPL from €450 to €100</b> through iterative testing and conversion tracking.</li>
+            <li>Built automated inbound nurture workflows tightly aligned with sales teams.</li>
+            <li>Set up the outbound channel: enrichment-based prospecting and targeted sequences run with Sales.</li>
+          </ul>
+        </li>
+        <li>
+          <div class="top"><h3>Earlier experience</h3><span class="when">2014 to 2020</span></div>
+          <ul>
+            <li><b>TWIL</b>: e-commerce marketing built from scratch.</li>
+            <li><b>Gingerminds</b>: agency, SEO and SEA.</li>
+            <li><b>My Little Big Wine</b>: content creator, wine blog and YouTube channel, Blog Awards 2016 finalist.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" id="competences" aria-labelledby="t-sk" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="t-sk">Marketing expertise and tools</h2>
+      <p class="lead">What I run day to day, and what I build myself.</p>
+      <div class="skills">
+        <div><h3>Core expertise</h3><ul>
+          <li>Multi-country paid acquisition (Google, LinkedIn, Meta)</li>
+          <li>Signal-based outbound and ABM</li>
+          <li>Conversion tracking and attribution</li>
+          <li>Pipeline reporting</li>
+          <li>CRO and landing pages, SEO</li>
+          <li>Test &amp; learn and AI experiments</li>
+          <li>Marketing automation</li>
+          <li>Team leadership</li>
+        </ul></div>
+        <div><h3>Daily tools</h3><ul>
+          <li><b>CRM and automation:</b> Salesforce and HubSpot</li>
+          <li><b>Analytics and paid:</b> GA4, Google Ads, LinkedIn Ads, Meta Ads</li>
+          <li><b>Prospecting and ABM:</b> Demandbase (intent), LinkedIn Sales Navigator, Cognism, Apollo</li>
+        </ul></div>
+        <div><h3>Enrichment, automation, AI</h3><ul>
+          <li>CaptainData, Dropcontact, Lemlist</li>
+          <li>ChatGPT, Claude, Gemini</li>
+          <li>Clay<span class="new">new, December 2026</span></li>
+          <li>n8n and webhooks<span class="new">new, December 2026</span></li>
+        </ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="preuves" aria-labelledby="t-proofs" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="t-proofs">What I'm building right now</h2>
+      <p class="lead">Each piece runs for real: it's how I'm preparing my next move. Results are published here as they come in, real figures only.</p>
+      <div class="proofs">
+        <article class="proof">
+          <span class="status">In progress</span>
+          <h3>Enrichment and scoring workflow</h3>
+          <dl>
+            <div><dt>Context</dt><dd>A list of 60 target companies, with no priority and no identified contact.</dd></div>
+            <div><dt>What I'm building</dt><dd>Clay enrichment, n8n orchestration, and an LLM that reads job postings and drafts an outreach angle. A, B or C score every week.</dd></div>
+            <div><dt>Result</dt><dd>Published end of December 2026.</dd></div>
+          </dl>
+          <div class="tags"><span>Clay</span><span>n8n</span><span>LLM</span><span>Google Sheets</span></div>
+        </article>
+        <article class="proof">
+          <span class="status">In progress</span>
+          <h3>End-to-end automated outbound sequence</h3>
+          <dl>
+            <div><dt>Context</dt><dd>Reach A accounts at the right time, with a message about their actual need.</dd></div>
+            <div><dt>What I'm building</dt><dd>Five email and LinkedIn touches over 14 days, AI-classified replies, automatic pipeline updates, and capped sending to protect deliverability.</dd></div>
+            <div><dt>Result</dt><dd>Published end of December 2026.</dd></div>
+          </dl>
+          <div class="tags"><span>n8n</span><span>Webhooks</span><span>Google Sheets</span><span>Gmail API</span></div>
+        </article>
+        <article class="proof">
+          <span class="status">In progress</span>
+          <h3>A LinkedIn Ads campaign on my own ICP</h3>
+          <dl>
+            <div><dt>Context</dt><dd>Get in front of CMOs and B2B SaaS leaders hiring a growth profile.</dd></div>
+            <div><dt>What I'm building</dt><dd>Thought Leader Ads on my posts, ABM and market audiences, UTM and Insight Tag tracking, cost-per-meeting reporting.</dd></div>
+            <div><dt>Result</dt><dd>Published end of December 2026.</dd></div>
+          </dl>
+          <div class="tags"><span>LinkedIn Ads</span><span>Insight Tag</span><span>UTM</span><span>Plausible</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="band contact" id="contact" aria-labelledby="t-ct">
+  <div class="wrap">
+    <h2 id="t-ct">Looking for a demand gen lead who builds?</h2>
+    <p>My next move: a Head of Growth or Head of Demand Gen role in a SaaS company where my impact is visible, hybrid from Nantes. Let's talk about your pipeline in 20 minutes.</p>
+    <div class="btns" style="margin-top:22px">
+        <a class="btn main" href="https://calendar.app.google/WXJCm1Kimjv1PpbJ7" target="_blank" rel="noopener" data-track="contact-rdv">Book 20 minutes</a>
+        <a class="btn ghost" href="https://drive.google.com/file/d/1bCShXZyRX5YzEyiOhryfkXU80Dqn4VVz/view?usp=sharing" target="_blank" rel="noopener" data-track="contact-cv">Resume (PDF)</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/helene-hurand/?locale=en-US" target="_blank" rel="noopener" data-track="contact-linkedin">LinkedIn profile</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Hélène Hurand · Site built and measured like a campaign: visits are tracked anonymously.</div></footer>
+
+<script>
+{
+  document.querySelectorAll('[data-track]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var name = el.getAttribute('data-track');
+      try { if (window.plausible) window.plausible(name); } catch (e) {}
+      try { if (window.gtag) window.gtag('event', name); } catch (e) {}
+    });
+  });
+}
+</script>
+</body>
+</html>

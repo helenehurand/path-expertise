@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets : un pipeline ABM avec Clay, n8n et l'IA | Hélène Hurand</title>
+<meta name="description" content="Trois projets menés par Hélène Hurand en décembre 2026 : scoring de comptes avec Clay, n8n et un LLM, séquence outbound automatisée de bout en bout, campagne LinkedIn Thought Leader Ads.">
+<link rel="canonical" href="https://helenehurand.github.io/path-expertise/projets.html">
+<link rel="alternate" hreflang="fr" href="https://helenehurand.github.io/path-expertise/projets.html">
+<link rel="alternate" hreflang="en" href="https://helenehurand.github.io/path-expertise/en/projects.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,700;0,800;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<!-- TRACKING : coller ici le script Plausible ou GA4, puis le LinkedIn Insight Tag (Campaign Manager > Analyser > Insight Tag) -->
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0b1a2b);--ink:light-dark(#10375d,#e8eff7);--text:light-dark(#2a4d73,#c9d7e6);
+  --blue:#296297;--navy:light-dark(#10375d,#dce8f4);--ice:light-dark(#f4f7fa,#11253b);--line:light-dark(#bfd0e0,#24405e);
+  --mid:light-dark(#5381ab,#89a8c5);--card:light-dark(#ffffff,#0f2236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:300 16.5px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+b,strong{font-weight:700;color:var(--navy)}
+.wrap{max-width:1160px;margin:0 auto}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance;color:var(--navy)}
+h2{font-size:clamp(26px,3.2vw,36px);font-weight:700;margin-bottom:10px}
+h3{font-size:18px;font-weight:700;line-height:1.3;color:var(--blue)}
+:root[data-theme=dark] h3{color:#89a8c5}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:17px;margin-bottom:34px}
+.kicker{text-transform:uppercase;color:var(--blue);font-weight:500}
+
+/* navigation */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;padding:12px max(5vw,16px)}
+nav .me{font-weight:800;color:var(--navy);margin-right:auto;text-decoration:none;text-transform:uppercase}
+nav a{text-decoration:none;font-size:15px;padding:8px 2px;font-weight:500;color:var(--blue)}
+nav .cta{background:var(--blue);color:#fff;padding:9px 18px;border-radius:999px}
+a:focus-visible{outline:3px solid var(--mid);outline-offset:3px}
+
+/* héros */
+.hero{padding-top:clamp(28px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:stretch}
+.side{background:var(--blue);color:#fff;border-radius:28px 140px 140px 28px / 28px 50% 50% 28px;padding:32px 56px 32px 28px}
+.photo{width:190px;height:220px;margin:0 auto 26px;border-radius:50%;overflow:hidden;background:#fff;border:6px solid #fff}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.side h3{color:#fff;font-size:15px;text-transform:uppercase;margin:18px 0 6px}
+.side ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.7}
+.side a{text-decoration:none}
+.id{display:flex;flex-direction:column;justify-content:center}
+.id h1{font-size:clamp(40px,6.4vw,68px);font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+.id .kicker{font-size:clamp(16px,1.9vw,21px);margin:12px 0 22px}
+.fact{font-size:16.5px;margin:0 0 16px;max-width:62ch}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 40px}
+.faq h3{font-size:17px;margin-bottom:6px}
+.faq p{font-size:15.5px}
+@media (max-width:900px){.faq{grid-template-columns:minmax(0,1fr)}}
+.teaser{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+.teaser p{margin:0}
+.page-head h1{font-size:clamp(32px,4.6vw,52px);font-weight:800;color:var(--navy);margin:6px 0 14px}
+.page-head .lead{margin-bottom:0}
+.id blockquote{margin:0 0 28px;font-style:italic;font-weight:400;font-size:17.5px;color:var(--navy);max-width:60ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font-weight:500;text-decoration:none;border:2px solid var(--blue)}
+.btn.main{background:var(--blue);color:#fff}
+.btn.ghost{color:var(--blue)}
+:root[data-theme=dark] .btn.ghost{color:#dce8f4}
+
+/* pipeline */
+.pipe-band{background:var(--ice)}
+.pipe-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px;margin-bottom:26px}
+.pipe-h h2{margin:0}
+.pipe-h span{font-style:italic;color:var(--mid);font-size:14.5px}
+.stages-box{position:relative}
+.stages{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.stages::before{content:"";position:absolute;left:10%;right:10%;top:27px;height:2px;background:var(--line)}
+.stages li{text-align:center}
+.dot{position:relative;z-index:1;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:2px solid var(--blue);color:var(--blue);font-weight:700;font-size:18px}
+.stages li:last-child .dot{background:var(--blue);color:#fff}
+.stages b{display:block;font-size:15.5px}
+.stages small{display:block;font-size:13.5px;line-height:1.45;margin-top:2px}
+.signal{position:absolute;top:22px;left:10%;width:12px;height:12px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 6px rgba(41,98,151,.2);animation:run 6s ease-in-out infinite}
+@keyframes run{0%{left:10%;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:calc(90% - 12px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.signal{display:none}html{scroll-behavior:auto}}
+
+/* chiffres */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--blue)}
+.fig{padding:22px 20px 4px 0}
+.fig + .fig{padding-left:20px;border-left:1px solid var(--line)}
+.fig .n{font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.05;color:var(--blue);white-space:nowrap}
+:root[data-theme=dark] .fig .n{color:#89a8c5}
+.fig p{margin-top:10px;font-size:14.5px}
+
+/* projets */
+.proofs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.proof{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.status{align-self:flex-start;font-size:13px;font-weight:500;font-style:italic;padding:3px 12px;border-radius:999px;background:var(--ice);color:var(--blue);margin-bottom:14px}
+.proof h3{margin-bottom:14px}
+.proof dl{margin:0;display:grid;gap:10px}
+.proof dt{font-size:13px;font-weight:700;color:var(--navy)}
+.proof dd{margin:0;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:18px}
+.tags span{font-size:13px;padding:3px 11px;border-radius:999px;border:1px solid var(--line);color:var(--blue)}
+
+/* frise */
+.xp{list-style:none;margin:0;padding:0 0 0 28px;border-left:2px solid var(--blue)}
+.xp>li{position:relative;padding:0 0 30px}
+.xp>li::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--blue);border:3px solid var(--bg)}
+.xp .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px}
+.xp .when{font-style:italic;font-weight:500;color:var(--blue);font-size:14.5px;white-space:nowrap}
+.xp .co{font-style:italic;color:var(--mid);margin:2px 0 8px}
+.xp ul{margin:0;padding-left:20px}
+.xp ul li{margin:4px 0;max-width:72ch}
+.xp ul li::marker{color:var(--blue)}
+
+/* compétences */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.skills>div{background:var(--ice);border-radius:18px;padding:22px}
+.skills h3{text-transform:uppercase;font-size:15px;margin-bottom:10px}
+.skills ul{list-style:none;margin:0;padding:0;font-size:15px}
+.skills li{padding:3px 0}
+.new{font-size:12px;font-style:italic;color:var(--blue);margin-left:6px}
+
+/* contact */
+.contact{background:var(--blue);color:#fff}
+.contact h2,.contact b{color:#fff}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact .btn.main{background:#fff;color:var(--blue);border-color:#fff}
+.contact .btn.ghost{color:#fff;border-color:rgba(255,255,255,.6)}
+.coords{list-style:none;margin:0;padding:0}
+.coords li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.coords small{display:block;font-size:13px;opacity:.8}
+.note{font-size:13px;opacity:.8;margin-top:14px}
+footer{background:#10375d;color:#bfd0e0;font-size:13px;padding:18px max(5vw,16px) 26px}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .side{border-radius:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 28px;align-items:center;padding:24px}
+  .photo{grid-row:span 3;width:150px;height:174px;margin:0}
+  .side h3{margin-top:8px}
+  .proofs,.skills{grid-template-columns:minmax(0,1fr)}
+  .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fig:nth-child(3){padding-left:0;border-left:0}
+  .contact .grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:600px){
+  nav a:not(.cta):not(.me):not(.lang){display:none}
+  .side{grid-template-columns:minmax(0,1fr)}
+  .photo{grid-row:auto;margin:0 auto 12px}
+  .id{order:-1}
+  .fig .n{white-space:normal}
+  .stages{grid-template-columns:minmax(0,1fr);gap:10px}
+  .stages::before{left:27px;right:auto;top:28px;bottom:28px;width:2px;height:auto}
+  .stages li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;text-align:left}
+  .dot{margin:0}
+  .signal{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="me" href="index.html">Hélène Hurand</a>
+    <a href="index.html">Profil</a>
+    <a href="index.html#parcours">Parcours</a>
+    <a href="index.html#faq">FAQ</a>
+    <a class="lang" href="en/projects.html" hreflang="en" lang="en">EN</a>
+    <a class="cta" href="#contact" data-track="nav-contact">Contact</a>
+  </div>
+</nav>
+
+<header class="band page-head" id="top">
+  <div class="wrap">
+    <p class="kicker">Projets en cours · décembre 2026</p>
+    <h1>Ce que je construis en ce moment</h1>
+    <p class="lead">Je pilote ces sujets au quotidien. Ici, je les construis moi-même, de bout en bout, pour en maîtriser chaque brique : données, automatisation et IA.</p>
+  </div>
+</header>
+
+<main>
+<section class="band pipe-band" aria-labelledby="t-pipe">
+    <div class="wrap">
+      <div class="pipe-h">
+        <h2 id="t-pipe">Un pipeline ABM construit avec Clay, n8n et l'IA</h2>
+        <span>Projet personnel, construit en décembre 2026</span>
+      </div>
+      <div class="stages-box">
+        <span class="signal" aria-hidden="true"></span>
+        <ol class="stages">
+          <li><span class="dot">1</span><div><b>Comptes ciblés</b><small>Liste ABM, SaaS B2B</small></div></li>
+          <li><span class="dot">2</span><div><b>Enrichis</b><small>Clay : taille, levée, contact</small></div></li>
+          <li><span class="dot">3</span><div><b>Scorés par IA</b><small>n8n + LLM : besoin, angle</small></div></li>
+          <li><span class="dot">4</span><div><b>Séquence</b><small>Email + LinkedIn, 5 touches</small></div></li>
+          <li><span class="dot">5</span><div><b>Rendez-vous</b><small>Suivis dans un Google Sheet</small></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+<section class="band" id="projets" aria-labelledby="t-proofs">
+    <div class="wrap">
+      <h2 id="t-proofs">Les trois projets</h2>
+      <p class="lead">Les résultats sont publiés ici au fur et à mesure, chiffres réels uniquement.</p>
+      <div class="proofs">
+        <article class="proof">
+          <span class="status">En construction</span>
+          <h3>Workflow d'enrichissement et de scoring</h3>
+          <dl>
+            <div><dt>Contexte</dt><dd>Une liste de 60 entreprises cibles, sans priorité ni contact identifié.</dd></div>
+            <div><dt>Ce que je construis</dt><dd>Enrichissement Clay, orchestration n8n, un LLM qui lit les signaux publics de chaque compte (site, actualités, levées de fonds) et rédige un angle d'approche. Score A, B ou C chaque semaine.</dd></div>
+            <div><dt>Résultat</dt><dd>Publié fin décembre 2026.</dd></div>
+          </dl>
+          <div class="tags"><span>Clay</span><span>n8n</span><span>LLM</span><span>Google Sheets</span></div>
+        </article>
+        <article class="proof">
+          <span class="status">En construction</span>
+          <h3>Séquence outbound automatisée de bout en bout</h3>
+          <dl>
+            <div><dt>Contexte</dt><dd>Toucher les comptes A au bon moment, avec un message qui parle de leur besoin réel.</dd></div>
+            <div><dt>Ce que je construis</dt><dd>Cinq touches email et LinkedIn sur 14 jours, réponses classées par IA, pipeline mis à jour automatiquement, envois plafonnés pour protéger la délivrabilité.</dd></div>
+            <div><dt>Résultat</dt><dd>Publié fin décembre 2026.</dd></div>
+          </dl>
+          <div class="tags"><span>n8n</span><span>Webhooks</span><span>Google Sheets</span><span>Gmail API</span></div>
+        </article>
+        <article class="proof">
+          <span class="status">En construction</span>
+          <h3>Une campagne LinkedIn Thought Leader Ads de bout en bout</h3>
+          <dl>
+            <div><dt>Contexte</dt><dd>Mesurer ce qu'une petite campagne Thought Leader Ads produit sur une audience SaaS B2B, du clic au rendez-vous.</dd></div>
+            <div><dt>Ce que je construis</dt><dd>Thought Leader Ads sur mes posts, audience ABM et audience marché, tracking UTM et Insight Tag, reporting au coût par rendez-vous.</dd></div>
+            <div><dt>Résultat</dt><dd>Publié fin décembre 2026.</dd></div>
+          </dl>
+          <div class="tags"><span>LinkedIn Ads</span><span>Insight Tag</span><span>UTM</span><span>Plausible</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="band contact" id="contact" aria-labelledby="t-ct">
+  <div class="wrap">
+    <h2 id="t-ct">Échanger sur la croissance B2B</h2>
+    <p>ABM, acquisition payante, outbound, automatisation : je partage volontiers mes workflows et mes retours d'expérience.</p>
+    <div class="btns" style="margin-top:22px">
+        <a class="btn main" href="mailto:helene.hurand@gmail.com" data-track="contact-email">M'écrire</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/helene-hurand/" target="_blank" rel="noopener" data-track="contact-linkedin">Profil LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Hélène Hurand · Growth Marketing &amp; Demand Gen B2B, Nantes · Mis à jour le 1er décembre 2026</div></footer>
+
+<script>
+{
+  document.querySelectorAll('[data-track]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      var name = el.getAttribute('data-track');
+      try { if (window.plausible) window.plausible(name); } catch (e) {}
+      try { if (window.gtag) window.gtag('event', name); } catch (e) {}
+    });
+  });
+}
+</script>
+</body>
+</html>

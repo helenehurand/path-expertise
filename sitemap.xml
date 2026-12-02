@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://helenehurand.github.io/path-expertise/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helenehurand.github.io/path-expertise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helenehurand.github.io/path-expertise/en/"/>
+  </url>
+  <url>
+    <loc>https://helenehurand.github.io/path-expertise/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helenehurand.github.io/path-expertise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helenehurand.github.io/path-expertise/en/"/>
+  </url>
+  <url>
+    <loc>https://helenehurand.github.io/path-expertise/projets.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helenehurand.github.io/path-expertise/projets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helenehurand.github.io/path-expertise/en/projects.html"/>
+  </url>
+  <url>
+    <loc>https://helenehurand.github.io/path-expertise/en/projects.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://helenehurand.github.io/path-expertise/projets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://helenehurand.github.io/path-expertise/en/projects.html"/>
+  </url>
+</urlset>
